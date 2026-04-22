@@ -1,12 +1,12 @@
 # Marketing OS Workshop
 
-20 battle-tested marketing skills for Claude Cowork / Claude Code. Built for solopreneurs and small teams who want to run marketing out of one AI workspace instead of ten different tools.
+21 battle-tested marketing skills for Claude Cowork / Claude Code. Built for solopreneurs and small teams who want to run marketing out of one AI workspace instead of ten different tools.
 
 ## What's inside
 
 | Category | Skills |
 |---|---|
-| **Content writing (8)** | Landing pages, general copywriting, newsletters, email sequences, X/Twitter articles, LinkedIn posts, long-form tweets, content repurpose (multi-channel) |
+| **Content writing (9)** | Landing pages, general copywriting, newsletters, email sequences, X/Twitter articles, LinkedIn posts, long-form tweets, viral hooks, content repurpose (multi-channel) |
 | **Research & strategy (5)** | Keyword research, interesting-idea sharpener, offer architect, lead magnet builder, LLM council (multi-advisor stress-test) |
 | **Design, editing & polish (3)** | Frontend / UI design, 9-pass editing, anti-slop final pass |
 | **Setup & meta (3)** | Business interview (builds your Global Instructions), skill creator (from content or from scratch), skill-creator interview (extracts workflows from your head) |
@@ -26,7 +26,7 @@ In Claude Cowork:
 6. Find **Marketing OS Workshop**
 7. Click **Install**
 
-All 20 skills now available as slash commands inside Claude Cowork.
+All 21 skills now available as slash commands inside Claude Cowork.
 
 ## Run order (first time)
 
@@ -51,6 +51,7 @@ All slash commands:
 - `/articlewriter-v2`
 - `/linkedinwriter-v2`
 - `/longformtweets-workshop-v2`
+- `/viral-x-hooks-v2`
 - `/repurpose-workshop-v2`
 
 **Research & strategy**
