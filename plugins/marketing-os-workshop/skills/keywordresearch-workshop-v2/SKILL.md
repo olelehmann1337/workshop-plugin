@@ -466,7 +466,7 @@ Hand off to:
 - **newsletter-workshop** — repurposes anchor content into newsletter editions
 - **emailsequence-workshop** — builds nurture sequences for the lead magnets the plan recommends
 - **leadmagnet-workshop** — creates the freebies that capture email at the top of each pillar
-- **repurpose-workshop** — atomizes flagship pieces into platform-native posts
+- **repurpose-workshop-v2** — atomizes flagship pieces into platform-native posts
 
 This skill builds the strategy. Other skills handle execution.
 

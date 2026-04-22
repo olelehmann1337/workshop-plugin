@@ -278,7 +278,7 @@ Before shipping, verify each:
 
 **This skill feeds into:**
 - `antislop-workshop-v2` — run as a final voice pass before posting.
-- `repurpose-workshop` / `vibe2-content-atomizer` — turn the article into LinkedIn, newsletter, thread, and YouTube variants.
+- `repurpose-workshop-v2` / `vibe2-content-atomizer` — turn the article into LinkedIn, newsletter, thread, and YouTube variants.
 
 **Adjacent:**
 - `longformtweets-workshop-v2` — for shorter long-form posts (500-3000 chars) rather than full articles.

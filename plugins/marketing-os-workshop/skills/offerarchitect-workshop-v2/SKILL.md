@@ -340,7 +340,7 @@ Next session suggestion: write the 12-email launch sequence using the insight bu
 - `landingpage-workshop` — turns the offer package into a full sales page
 - `emailsequence-workshop` — builds the 12-email launch sequence around the Why Now hook
 - `newsletter-workshop` — writes the daily insight emails for the 90-day rotation
-- `longformtweets-workshop` / `repurpose-workshop` — turns the Protagonist Post into social content
+- `longformtweets-workshop-v2` / `repurpose-workshop-v2` — turns the Protagonist Post into social content
 - `anti-slop` — MANDATORY pass on every output before delivery
 
 ## the test

@@ -442,7 +442,7 @@ took about 3 hours to build. ill share the full breakdown in my newsletter this 
 - **landingpage-workshop**: A finished sales page surfaces the strongest claims and customer language — both translate directly into long-form tweets.
 
 **This skill feeds INTO:**
-- **repurpose-workshop**: Once a long-form tweet lands, repurpose it into LinkedIn, Instagram carousel, threads, etc. Don't write each one from scratch.
+- **repurpose-workshop-v2**: Once a long-form tweet lands, repurpose it into LinkedIn, Instagram carousel, threads, etc. Don't write each one from scratch.
 
 **Mandatory partners:**
 - **anti-slop / antislop-workshop**: Final filter on every tweet output. Non-negotiable.

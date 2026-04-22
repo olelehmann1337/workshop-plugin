@@ -455,7 +455,7 @@ saying that'll be you. But it might be.
 **Feeds OUT of this skill:**
 - **antislop-workshop** — MANDATORY pass on every newsletter before presenting. Zero AI-sounding copy gets through.
 - **emailsequence-workshop** — Newsletters become the spine of welcome sequences and launch sequences. A great newsletter = a great Email 3.
-- **repurpose-workshop** — One newsletter becomes 5-8 platform-native posts (LinkedIn, X, Threads, IG carousel).
+- **repurpose-workshop-v2** — One newsletter becomes 5-8 platform-native posts (LinkedIn, X, Threads, IG carousel).
 - **landingpage-workshop** — Newsletter CTAs link to sales pages built with this skill. Use the same angle and core story on both.
 
 **Social > Email Flywheel:**

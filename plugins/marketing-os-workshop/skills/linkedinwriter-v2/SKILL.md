@@ -358,7 +358,7 @@ Before delivering the final post, verify:
 
 **This skill feeds into:**
 - `antislop-workshop-v2` — optional final voice pass before posting.
-- `repurpose-workshop` / `vibe2-content-atomizer` — turn one LinkedIn post into a thread, newsletter, tweet, and YouTube short.
+- `repurpose-workshop-v2` / `vibe2-content-atomizer` — turn one LinkedIn post into a thread, newsletter, tweet, and YouTube short.
 
 **Adjacent:**
 - `longformtweets-workshop-v2` — for longer-form X/Twitter posts with different structural patterns.

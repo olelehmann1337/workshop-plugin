@@ -5,14 +5,14 @@
     "url": "https://www.theaisolopreneur.com"
   },
   "metadata": {
-    "description": "Marketing OS Workshop — 19 marketing skills built for solopreneurs running Claude Cowork.",
+    "description": "Marketing OS Workshop — 20 marketing skills built for solopreneurs running Claude Cowork.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "marketing-os-workshop",
       "source": "./plugins/marketing-os-workshop",
-      "description": "19 battle-tested marketing skills for solopreneurs: landing pages, emails, newsletters, X/LinkedIn, SEO, lead magnets, anti-slop editing, skill creation, and a business-interview that builds your Global Instructions. Every skill pulls context from CLAUDE.md.",
+      "description": "20 battle-tested marketing skills for solopreneurs: landing pages, emails, newsletters, X/LinkedIn, SEO, lead magnets, anti-slop editing, skill creation, and a business-interview that builds your Global Instructions. Every skill pulls context from CLAUDE.md.",
       "version": "1.0.0",
       "tags": ["marketing", "copywriting", "landing-pages", "email-sequences", "solopreneur", "workshop", "claude-cowork"]
     }
