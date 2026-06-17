@@ -1,13 +1,13 @@
 # Marketing OS Workshop
 
-21 battle-tested marketing skills for Claude Cowork / Claude Code. Built for solopreneurs and small teams who want to run marketing out of one AI workspace instead of ten different tools.
+23 battle-tested marketing skills for Claude Cowork / Claude Code. Built for solopreneurs and small teams who want to run marketing out of one AI workspace instead of ten different tools.
 
 ## What's inside
 
 | Category | Skills |
 |---|---|
 | **Content writing (9)** | Landing pages, general copywriting, newsletters, email sequences, X/Twitter articles, LinkedIn posts, long-form tweets, viral hooks, content repurpose (multi-channel) |
-| **Research & strategy (5)** | Keyword research, interesting-idea sharpener, offer architect, lead magnet builder, LLM council (multi-advisor stress-test) |
+| **Research & strategy (7)** | Keyword research, interesting-idea sharpener, offer architect, lead magnet builder, buyer simulation, Minto structure, LLM council (multi-advisor stress-test) |
 | **Design, editing & polish (3)** | Frontend / UI design, 9-pass editing, anti-slop final pass |
 | **Setup & meta (3)** | Business interview (builds your Global Instructions), skill creator (from content or from scratch), skill-creator interview (extracts workflows from your head) |
 | **SEO (1)** | On-page SEO audit |
@@ -59,6 +59,8 @@ All slash commands:
 - `/interesting-workshop-v2`
 - `/offerarchitect-workshop-v2`
 - `/leadmagnet-workshop-v2`
+- `/buy-or-bounce`
+- `/minto`
 - `/llm-council-v2`
 
 **Design, editing & polish**
